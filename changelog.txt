@@ -1,0 +1,17 @@
+== Changelog ==
+
+
+= 1.0.2 - 2024-07-10 =
+* Tweak: Increase timeout in requests.
+* Tweak: Improved importer for different servers.
+* Tweak: Added cached to import revslider.
+* Tweak: Added tribe-events templates import.
+* Bug Fix: Fixed deprecation PHP syntax.
+
+
+= 1.0.1 - 2024-06-04 =
+* Bug Fix: Fixed form field font size for mobile phone.
+
+
+= 1.0.0 - 2021-09-06 =
+* Release
